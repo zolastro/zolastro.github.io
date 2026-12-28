@@ -43,6 +43,13 @@ I work in the **Speech and Natural Language Technologies** department at Vicomte
 * Develop tailored language technology solutions for companies and public institutions, deployed on their own infrastructure.
 * Supervise and mentor interns and junior researchers in the Speech and Natural Language Technologies department.
 
+### **Genengine – Full-stack Software Developer**
+
+*Málaga, Spain*
+*2018 – 2019*
+
+* Contributed to the development of **Genengine**, an application designed to promote and streamline the practice of **genomic medicine**, aiming to reduce diagnostic delays in **rare diseases**.
+
 ---
 
 # 📖 Education
