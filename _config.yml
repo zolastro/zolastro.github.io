@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "David Ponce"
-  avatar           : "images/600_adponce.jpg"
+  avatar           : "images/600_adponce.png"
   bio              : "Researcher in Speech and Natural Language Technologies @ Vicomtech"
   location         : "Donostia/San Sebastian, Spain"
   employer         :
