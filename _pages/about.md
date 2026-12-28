@@ -30,6 +30,21 @@ I work in the **Speech and Natural Language Technologies** department at Vicomte
 
 ---
 
+# 🏢 Employment History
+
+### **Vicomtech – Researcher in Speech and Natural Language Technologies**
+
+*San Sebastián, Spain*
+*2020 – Present*
+
+* Conduct research and development in **Natural Language Generation**, **Machine Translation**, and **Text Simplification** for underrepresented languages.
+* Lead and contribute to cutting-edge projects, including **ADAGIO**, **ADAPT-IA**, and **IRAZ**, focusing on adapting language models to specific domains, optimizing them, and advancing **Green AI** methodologies.
+* Collaborate on national and international initiatives to improve accessibility and sustainability in NLP.
+* Develop tailored language technology solutions for companies and public institutions, deployed on their own infrastructure.
+* Supervise and mentor interns and junior researchers in the Speech and Natural Language Technologies department.
+
+---
+
 # 📖 Education
 
 * **Ph.D. in Natural Language Processing (2022–Present)**
@@ -44,21 +59,6 @@ I work in the **Speech and Natural Language Technologies** department at Vicomte
 
 * **B.Sc. in Computer Science (2015–2019)**
   University of Malaga
-
----
-
-# 🏢 Employment History
-
-### **Vicomtech – Researcher in Speech and Natural Language Technologies**
-
-*San Sebastián, Spain*
-*2020 – Present*
-
-* Conduct research and development in **Natural Language Generation**, **Machine Translation**, and **Text Simplification** for underrepresented languages.
-* Lead and contribute to cutting-edge projects, including **ADAGIO**, **ADAPT-IA**, and **IRAZ**, focusing on adapting language models to specific domains, optimizing them, and advancing **Green AI** methodologies.
-* Collaborate on national and international initiatives to improve accessibility and sustainability in NLP.
-* Develop tailored language technology solutions for companies and public institutions, deployed on their own infrastructure.
-* Supervise and mentor interns and junior researchers in the Speech and Natural Language Technologies department.
 
 ---
 
